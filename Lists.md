@@ -1,0 +1,75 @@
+
+## Usage
+
+```html
+            <rw-list no-ripple dividers v-model="selected2">
+                <rw-list-item title="Item title 1">
+                    This is some content for a subtitle.
+                </rw-list-item>
+                <rw-list-item disabled title="Item title 1">
+                    This is some content for a subtitle.
+                </rw-list-item>
+                <rw-list-item id="item3" title="Item title 1">
+                    This is some content for a subtitle.
+                </rw-list-item>
+            </rw-list>
+```
+
+or with groups, headers and dividers
+
+```html
+          <rw-list v-model="selected">
+                <rw-list-header>Header</rw-list-header>
+                <rw-list-item id="item1" title="Item title 1">
+                    This is some content for a subtitle.
+                </rw-list-item>
+
+                <rw-list-group title="List Group" icon="directions_run">
+                    <rw-list-item id="subitem1" title="Item title 3" icon="favorite">
+                        This is some content for a subtitle.
+                    </rw-list-item>
+                    <rw-list-item title="Item title 1">
+                        This is some content for a subtitle.
+                    </rw-list-item>
+                    <rw-list-item title="Item without subtitle"></rw-list-item>
+                </rw-list-group>
+                <rw-list-divider></rw-list-divider>
+                <rw-list-header>Another</rw-list-header>
+                <rw-list-item title="Item title 2" icon="school" icon-end>
+
+                </rw-list-item>
+                <rw-list-item title="Google" icon="favorite" href="http://google.com">
+                    This item is a link
+                </rw-list-item>
+                <rw-list-item @click="itemClicked($event)" title="Item title 3" icon="healing">
+                    This item is selected
+                </rw-list-item>
+
+            </rw-list>
+```
+
+
+### V-model
+V-model is connected to the id of the selected list item. Each rw-list-item should have an id property if v-model is used. 
+
+### Click handler
+@click is used, not @click.native
+
+### Properties
+
+#### rw-list
+* compact (self-explanatory)
+* large (3 lines)
+* no-ripple (ripple is active on all items by default)
+* dividers (puts dividers between items)
+
+#### rw-list-group
+* title=""
+* icon="material_icon_name"
+#### rw-list-item
+* title=""
+* icon="material_icon_name" (this puts an icon in the beginning)
+* icon-end="material_icon_name" (this puts an icon at the end)
+* id
+* disabled
+* The default slot is used for the subtitle / text.
