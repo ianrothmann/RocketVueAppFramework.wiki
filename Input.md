@@ -14,6 +14,8 @@
                         v-model="name"
                         prepend-icon="favorite"
                         append-icon="favorite"
+                        prefix="$"
+                        suffix="@gmail.com"
                 ></rw-input>
 ```
 ### Password
@@ -52,25 +54,27 @@
 ```
 
 ## Properties
+Properties to indicate type
 *  password
 *  multiline
 *  date
 *  time
-*  v-model
-*  label
-*  hint (by default shows only when focused, use "persistent-hint" to show permanently)
+
+*  v-model="variable"
+*  label=""
+*  hint="" (by default shows only when focused, use ':persistent-hint="true"' to show permanently)
 *  disabled
-*  name
-*  id
-*  suffix
-*  prefix
-*  maxlength
+*  name=""
+*  id=""
+*  suffix=""
+*  prefix=""
+*  maxlength="20"
 *  counter (use with maxlength property)
-*  prepend-icon (material icon name)
-*  append-icon (material icon name)
+*  prepend-icon="icon_name" (material icon name)
+*  append-icon="icon_name" (material icon name)
 *  autofocus
-*  error (boolean to activate red error state)
-*  error-text (use with error, contains the error message)
+*  error="true|false" (boolean to activate red error state)
+*  error-text="Error message" (use with error, contains the error message)
 
 **The error and error text does not need to be used with vee-validate, see below**
 
