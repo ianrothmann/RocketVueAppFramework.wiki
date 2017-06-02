@@ -1,7 +1,7 @@
 ## Types of inputs
 
 ### Text
-```
+```html
                 <rw-input
                         name="input-1"
                         id="input1"
@@ -16,10 +16,11 @@
                         append-icon="favorite"
                         prefix="$"
                         suffix="@gmail.com"
+                        @click.native="clicked($event)"
                 ></rw-input>
 ```
 ### Password
-```
+```html
                 <rw-input
                         label="Password"
                         v-model="password"
@@ -27,7 +28,7 @@
                 ></rw-input>
 ```
 ### Multi-line
-```
+```html
                 <rw-input
                         label="Some text"
                         v-model="name"
@@ -36,7 +37,7 @@
                 ></rw-input>
 ```
 ### Date
-```
+```html
                 <rw-input
                         label="Date"
                         date
@@ -82,7 +83,7 @@ Properties to indicate type
 ## Integrated Vee-Validate
 You can integrate Vee-Validate without having to manually set the error state or the error message. Just add the vee-validate directive.
 
-```
+```html
                 <rw-input
                         label="Integrated Vee-Validate"
                         v-model="email"
@@ -94,7 +95,7 @@ You can integrate Vee-Validate without having to manually set the error state or
 
  All other vee-validate directives/options are supported too.
 
-```
+```html
                 <rw-input
                         label="Integrated Vee-Validate"
                         v-model="email"
