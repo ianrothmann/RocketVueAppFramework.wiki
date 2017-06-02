@@ -70,6 +70,7 @@ V-model is connected to the id of the selected list item. Each rw-list-item shou
 * title=""
 * icon="material_icon_name" (this puts an icon in the beginning)
 * icon-end="material_icon_name" (this puts an icon at the end)
-* id
+* id=""
 * disabled
+* href="" (link somewhere)
 * The default slot is used for the subtitle / text.
