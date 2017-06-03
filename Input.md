@@ -17,6 +17,10 @@
                         prefix="$"
                         suffix="@gmail.com"
                         @click.native="clicked($event)"
+                        @input="input($event)"
+                        @focus="focus($event)"
+                        @blur="blurred($event)"
+                        @change="changed($event)"
                 ></rw-input>
 ```
 ### Password
