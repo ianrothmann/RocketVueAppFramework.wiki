@@ -1,5 +1,6 @@
 * side-icon creates the left hand burger icon for menus, it works with the @side-icon-click event
 * Toolbar items are packed on the right. rw-spacer could also be used in between.
+* active controls whether the item is selected/active.
 * Menus are also supported.
 
 ```html
