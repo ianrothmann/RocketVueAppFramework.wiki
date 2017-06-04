@@ -40,4 +40,19 @@ Any custom activator could be used within the **activator slot**. Icon and title
 ```
 
 ## Events
-Please note that on lists, @click is used an not @click.native.
+Please note that on lists @click is used an not @click.native.
+
+## Properties
+The following properties are supported, please see Vuetify documentation for more info.
+* dark : Boolean,
+* icon : String,
+* lazy : Boolean,
+* title : String,
+* offsetX: Boolean,
+* offsetY: Boolean,
+* disabled: Boolean,
+* left: Boolean,
+* right: Boolean,
+* top: Boolean,
+* bottom: Boolean,
+* origin : String
