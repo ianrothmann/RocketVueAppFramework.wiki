@@ -74,3 +74,29 @@ V-model is connected to the id of the selected list item. Each rw-list-item shou
 * disabled
 * href="" (link somewhere)
 * The default slot is used for the subtitle / text.
+* avatar="avatar_url"
+* avatar-end (puts the avatar at the end)
+
+##### Icon and Avatar
+* Icon is placed start by default if only icon is specified
+* Avatar is also placed start by default if only avatar is specified
+* If both icon and avatar is specified, avatar will be start, icon will be end
+* If avatar-end is specified, icon will be start, avatar will be end
+
+```html
+<rw-list no-ripple dividers v-model="selected2">
+                <rw-list-item title="Item title 1" avatar="https://randomuser.me/api/portraits/women/66.jpg">
+                    This is some content for a subtitle.
+                </rw-list-item>
+                <rw-list-item avatar-end disabled title="Item title 1" avatar="https://randomuser.me/api/portraits/women/65.jpg">
+                    This is some content for a subtitle.
+                </rw-list-item>
+                <rw-list-item id="item3" icon="menu" title="Item title 1" avatar="https://randomuser.me/api/portraits/women/67.jpg">
+                    This is some content for a subtitle.
+                </rw-list-item>
+                <rw-list-item avatar-end id="item4" icon="menu" title="Item title 1" avatar="https://randomuser.me/api/portraits/women/67.jpg">
+                    This is some content for a subtitle.
+                </rw-list-item>
+            </rw-list>
+
+```
