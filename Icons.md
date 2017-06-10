@@ -6,7 +6,8 @@ http://fontawesome.io/
 
 
 ```html
-<v-icon>material_icon_name</v-icon>
+<rw-icon>material_icon_name</rw-icon>
+<rw-icon dark>material_icon_name</rw-icon>
 ```
 
 Please refer to https://vuetifyjs.com/components/icons
