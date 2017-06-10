@@ -12,7 +12,7 @@ Use `rw-accord` and `rw-accord-panel` to create an accordion.
 ```
 
 ### About `rw-accord`:
-** It automatically closes the panels, only displaying one open panel at a time. To override this behaviour, use the `stay-open` property
+It automatically closes the panels, only displaying one open panel at a time. To override this behaviour, use the `stay-open` property
 
 ```html
 <rw-accord stay-open>
@@ -22,13 +22,13 @@ Use `rw-accord` and `rw-accord-panel` to create an accordion.
 
 ### About `rw-accord-panel`
 
-** To quickly specify accordions you can use the `title` and `icon` attributes on `rw-accord-panel` and place your content inside. 
-** It automatically puts padding inside your panel. If you do not want the padding, use the `full` property.
-** `class` adds the class to the title/header part, `inner-class` adds a class to the inner panel. **inner-class only works when `full` is not specified**
+* To quickly specify accordions you can use the `title` and `icon` attributes on `rw-accord-panel` and place your content inside. 
+* It automatically puts padding inside your panel. If you do not want the padding, use the `full` property.
+* `class` adds the class to the title/header part, `inner-class` adds a class to the inner panel. **inner-class only works when `full` is not specified**
 
 ### Rich content in the header panel
-** Do not specify the `title` attribute
-** Use the header slot with a div inside `rw-accord-panel`
+* Do not specify the `title` attribute
+* Use the header slot with a div inside `rw-accord-panel`
 
 ```html
 <rw-accord>
