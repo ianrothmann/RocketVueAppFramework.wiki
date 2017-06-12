@@ -3,7 +3,7 @@ You can now use `min_array_length:{number}` and `max_array_length:{number}` to v
 
 ### server:{route_resource_name},{column_name}
 
-You can also use `server:{route_resource_name},{column_name}`. This code comes directly from VueBridge na drequires VueBridgeJs to be used.
+You can also use `server:{route_resource_name},{column_name}`. This code comes from VueBridge and requires VueBridgeJs to be used.
 
 ```html
 <rw-input v-validate="'required|email|server:unique_email,email'" label="Email"></rw-input>
