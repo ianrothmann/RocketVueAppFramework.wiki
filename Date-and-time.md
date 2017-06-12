@@ -40,9 +40,11 @@ Allowed dates
 * allow-before and after could typically be used to connect 2 date pickers. Just bind on the same variable.
 
 For pickers with text inputs:
-* label
-* hint
-* persistent-hint
+* `label`
+* `hint`
+* `persistent-hint`
+* `disabled`
+* `no-margins` clears the margin on the text input
 * All text-input events are supported. @click, @focus etc.
 
 ```html
@@ -87,6 +89,9 @@ Date time pickers have all the options of both the date and time pickers.
             :allowed-dates="everyOtherDay"
     ></rw-datetime>
 ```
+* Initialise with `null`
+* `date-hint` and `time-hint` for hints. `persistent-hint` also available
+*
 ## Coloring
 * Use context modifiers (primary, secondary etc.)
 * Material palette classes using class="" is also supported
