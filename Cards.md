@@ -1,7 +1,7 @@
 ## Basic usage
 
 ```html
- <rw-card title="My title">
+ <rw-card title="My title" title-icon="favorite">
         The title property is used on the card if it should only contain a title. This is the content.
  </rw-card>
 ```
@@ -12,6 +12,7 @@ Context modifiers could be used:
 * The fill option fills the entire card, without it only the title bar is filled
 * Light or dark could also be used for font coloring
 * You can use any material color in the palette (see vuetify colors), by specifying class="color", for instance class="brown". If you use the class="" for color, you must use fill too. Using the class="" on the card element fills the entire card.
+* `title-icon` adds an icon before the title
 
 ```html
  <rw-card title="My title" primary fill light>
