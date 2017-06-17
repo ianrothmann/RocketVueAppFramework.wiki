@@ -67,6 +67,7 @@ Properties to indicate type
 
 *  v-model="variable"
 *  label=""
+*  placeholder="" (use placeholder instead of label if you don't want the flowing label effect, like a search bar)
 *  hint="" (by default shows only when focused, use ':persistent-hint="true"' to show permanently)
 *  disabled
 *  name=""
