@@ -100,3 +100,14 @@ V-model is connected to the id of the selected list item. Each rw-list-item shou
             </rw-list>
 
 ```
+
+### Custom content
+When you want to inset content like text inputs. Use the `custom` property of `rw-list-item`.
+
+```html
+  <rw-list dividers>
+    <rw-list-item custom>
+      <rw-input placeholder="Search" prepend-icon="search" full-width></rw-input>
+    </rw-list-item>
+   </rw-list>
+```
