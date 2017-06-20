@@ -10,4 +10,4 @@ The following parameters are supported:
 * `time` = "8:12am"
 * `datetime` = "9 September 2017, 8:12am"
 
-**The input MUST be in MySQL standard format YYYY-MM-DD HH:mm:ss, for example '2017-09-09 21:12:22' **
+** The input MUST be in MySQL standard format YYYY-MM-DD HH:mm:ss, for example '2017-09-09 21:12:22' **
