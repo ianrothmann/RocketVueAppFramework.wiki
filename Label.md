@@ -44,3 +44,10 @@ It automatically displays all sorts of values, arrays, files and images.
           },
 
 ```
+
+It is also possible to provide an object or an array of objects and specify `value-prop` to render a specific property of the object.
+
+```html
+  <rw-label label="Object" :value="obj" value-prop="valueName"></rw-label>
+  <rw-label label="Multi-value bullets with object" :value="valueArrOfObjects" value-prop="valueName"></rw-label>
+```
