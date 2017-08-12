@@ -1,8 +1,7 @@
 The icon components currently wraps the vuetify icon component.
 
-It supports material design icons and font awesome:
+It supports material design icons:
 https://material.io/icons/
-http://fontawesome.io/
 
 
 ```html
@@ -11,5 +10,3 @@ http://fontawesome.io/
 ```
 
 Please refer to https://vuetifyjs.com/components/icons
-
-Most components that take icons as properties only support material icons (not font awesome).
