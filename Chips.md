@@ -2,12 +2,13 @@
 * Use the material colour palette modifiers (`primary`, `secondary` etc)
 * Custom palette classes are also supported using `class=""`
 * To make it dismissible, use the `close` boolean property
-
+* The `value` determines whether it should show. @input is triggered on close click. Thus is works with v-model too.
 ```html
 <rw-chip>Pill chip</rw-chip>
 <rw-chip primary>Pill chip</rw-chip>
 <rw-chip light class="orange">Pill chip</rw-chip>
 <rw-chip :close="true">Pill chip</rw-chip>
+<rw-chip :close="true" primary :value="show" @input="closed()">Primary chip with close</rw-chip>
 ```
 
 ## Avatars
