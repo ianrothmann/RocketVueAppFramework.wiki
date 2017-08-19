@@ -1,0 +1,33 @@
+The map component can display a google map and (when in edit mode) drop a pin (connected to v-model). It also supports geocoding.
+
+The map component takes the following properties:
+* `mode`, which could be `edit` (default) or `view`.
+* `value`, or v-model. It takes an object `{lat:xx,lng:xx}`
+* `center` - a required property that sets the default center position when a value is not selected. It takes an object `{lat:xx,lng:xx}`.
+* `height` - the height of the map (default is 300px).
+* `label` - Displays a label at the top of the map
+* `name` - Only required if using v-validate
+
+
+```html
+ <rw-map v-model="selected" :center="centerAt" label="Location" v-validate="'required'" name="loc">
+ </rw-map>
+```
+or a complete example:
+
+```html
+ <rw-map mode="edit" height="400px" v-model="selected" :center="centerAt" label="Location" v-validate="'required'" name="loc">
+ </rw-map>
+```
+
+```javascript
+        data : {
+              centerAt : {
+                 lat : -26.708690, lng:27.102725
+              },
+              selected : null
+          },
+```
+
+## Vee-validate integration
+You can just use the v-validate directive directly (like all rw-inputs). It will automatically display the errors.
