@@ -8,6 +8,13 @@ The map component takes the following properties:
 * `label` - Displays a label at the top of the map
 * `name` - Only required if using v-validate
 
+To view:
+```html
+ <rw-map v-model="selected" :center="centerAt" mode="view">
+ </rw-map>
+```
+
+To edit:
 
 ```html
  <rw-map v-model="selected" :center="centerAt" label="Location" v-validate="'required'" name="loc">
