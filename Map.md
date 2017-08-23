@@ -64,3 +64,6 @@ The `@change` event is similar to the `@input` event but also adds an `address` 
 
 ## Viewport sizes
 If the map is given a width 550 or larger, it will display a full info window, otherwise a `info` icon is displayed revealing information on click.
+
+##Interaction
+Initially, a right click places the marker. right clicking again on the marker removes it.
