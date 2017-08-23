@@ -38,3 +38,26 @@ or a complete example:
 
 ## Vee-validate integration
 You can just use the v-validate directive directly (like all rw-inputs). It will automatically display the errors.
+
+## Events
+
+### Input
+The `@input` event returns an object
+
+```javascript
+{
+ lat : xxx,
+ lng : xxx
+}
+```
+
+### Change
+The `@change` event is similar to the `@input` event but also adds an `address` in the returned object which is the geocoded address of the marker.
+
+```javascript
+{
+ lat : xxx,
+ lng : xxx,
+ address : xxx
+}
+```
