@@ -20,3 +20,5 @@ For instance:
 ```
 
 In the example above, if the data has not changed, it returns a true (meaning yes navigate), or a dialog that returns a promise resolving whetter the user indicated `yes` to navigate away.
+
+You may use it inside any component.
