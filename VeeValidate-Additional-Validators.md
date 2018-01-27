@@ -11,11 +11,11 @@ You can also use `server:{route_resource_name},{column_name}`. This code comes f
 On the server side (Laravel):
 ```php
  web.php
- Route::get('/examples/rocketforms/unique_email/{code}', 'Examples\ExampleController@unique_email')->name('unique_email');
+ Route::get('/examples/rocketforms/unique_email/{email}', 'Examples\ExampleController@unique_email')->name('unique_email');
  
  Controller:
- public function unique_email($code){
-      return ['valid'=>false,'data'=>'The field is invalid. I am the server. You sent: '.$code];
+ public function unique_email($email){
+      return ['valid'=>false,'data'=>'The field is invalid. I am the server. You sent: '.$email];
  }
 ```
 You have to return an array with `valid`=>true/false and the message in `data`.
